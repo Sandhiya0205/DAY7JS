@@ -1,0 +1,98 @@
+<script>
+    let arr = [10, 20, 30];
+arr.push(40);
+console.log(arr); 
+
+let a = [10, 20, 30, 40];
+let removed = a.pop();
+console.log(removed); 
+console.log(a); 
+
+
+let b = [20, 30];
+b.unshift(10);
+console.log(b); 
+
+let c = [10, 20, 30];
+c.shift();
+console.log(c);
+
+let d = [1, 2, 3, 4];
+ d.map((e,i)=>{
+    console.log(e*2);
+
+ });
+
+
+let y = [1, 2, 3, 4, 5, 6];
+let even = y.filter((e,i)=> e%2===0);
+console.log(even); 
+
+let k = [5, 10, 15, 20];
+let result = k.find((e)=>e>10);
+console.log(result);
+
+
+let f = [10, 20, 30];
+console.log(arr.includes(20));
+
+let g = [10, 20, 30, 40];
+
+for (let i = 0; i < g.length; i++) {
+  console.log(g[i]);
+}
+
+
+let s = [10, 20, 30];
+let sum = 0;
+for (let i = 0; i < s.length; i++) {
+  sum += arr[i];
+}
+console.log(sum);
+
+
+let r = [1, 2, 3, 4, 5, 6];
+let count = 0;
+
+for (let i = 0; i < r.length; i++) {
+  if (r[i] % 2 === 0) {
+    count++;
+  }
+}
+
+console.log(count);
+
+
+let t = [10, 50, 20, 80];
+let max = arr[0];
+
+for (let i = 1; i < t.length; i++) {
+  if (t[i] > max) {
+    max = t[i];
+  }
+}
+
+console.log(max);
+
+let p = [1, 2, 3, 4, 5];
+
+for (let i = 0; i < p.length; i++) {
+  if (p[i] % 2 !== 0) {
+    console.log(p[i]);
+  }
+}
+
+let v = [5, 15, 25, 3];
+let coun = 0;
+
+for (let i = 0; i < v.length; i++) {
+  if (v[i] > 10) {
+    coun++;
+  }
+}
+
+console.log(coun);
+
+
+
+</script>
